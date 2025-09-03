@@ -1,0 +1,33 @@
+Name,Platform,Genre,Year,Publisher,Critic_Score,User_Score,NA_Sales,EU_Sales,JP_Sales,Global_Sales
+Mario Odyssey,Switch,Platform,2017,Nintendo,97,92,6.4,5.1,1.2,14.1
+Zelda BOTW,Switch,Action,2017,Nintendo,97,95,7.8,6.3,1.5,18.4
+Animal Crossing,Switch,Simulation,2020,Nintendo,90,90,9.2,8.7,3.6,24.5
+Forza Horizon 4,XOne,Racing,2018,Microsoft,92,88,2.1,2.4,0.1,5.1
+Halo 5,XOne,Shooter,2015,Microsoft,84,78,5.0,2.0,0.0,7.4
+God of War,PS4,Action,2018,Sony,94,93,4.2,4.9,0.3,11.0
+Spider-Man,PS4,Action,2018,Sony,87,90,5.0,5.2,0.2,11.4
+Gran Turismo Sport,PS4,Racing,2017,Sony,75,61,2.3,4.1,0.1,6.8
+FIFA 19,PS4,Sports,2018,EA,83,75,2.2,7.6,0.2,11.0
+FIFA 20,PS4,Sports,2019,EA,79,74,1.9,7.1,0.2,9.8
+FIFA 21,PS4,Sports,2020,EA,78,72,1.7,6.4,0.1,8.7
+FIFA 21,XOne,Sports,2020,EA,77,71,1.5,4.1,0.0,6.1
+FIFA 21,Switch,Sports,2020,EA,60,55,0.6,1.0,0.1,2.0
+The Last of Us Part II,PS4,Action,2020,Sony,93,58,4.0,4.8,0.2,10.2
+Ghost of Tsushima,PS4,Action,2020,Sony,83,91,3.4,3.8,0.5,8.5
+Bloodborne,PS4,Action,2015,Sony,92,89,1.4,2.1,0.3,4.2
+Mario Kart 8 Deluxe,Switch,Racing,2017,Nintendo,92,92,12.5,10.9,3.8,33.0
+Pokemon Sword,Switch,Role-Playing,2019,Nintendo,80,79,5.0,3.2,3.7,12.3
+Pokemon Shield,Switch,Role-Playing,2019,Nintendo,80,79,4.6,3.1,3.3,11.5
+Ring Fit Adventure,Switch,Sports,2019,Nintendo,83,88,5.8,4.5,2.5,14.0
+Cyberpunk 2077,PS4,Action,2020,CD Projekt,57,61,2.8,3.0,0.1,6.2
+Cyberpunk 2077,XOne,Action,2020,CD Projekt,61,65,2.0,2.3,0.0,5.0
+Cyberpunk 2077,PC,Action,2020,CD Projekt,86,78,1.0,2.5,0.1,4.5
+The Witcher 3,PC,Role-Playing,2015,CD Projekt,93,92,0.9,2.1,0.1,4.2
+The Witcher 3,PS4,Role-Playing,2015,CD Projekt,92,91,1.8,3.5,0.1,6.0
+The Witcher 3,XOne,Role-Playing,2015,CD Projekt,91,90,1.4,2.8,0.0,4.8
+Minecraft,PS4,Sandbox,2014,Mojang,85,89,3.0,3.3,0.2,7.2
+Minecraft,XOne,Sandbox,2014,Mojang,85,88,3.2,2.8,0.1,6.8
+Minecraft,Switch,Sandbox,2018,Mojang,86,90,4.2,3.7,0.6,9.1
+GTA V,PS4,Action,2014,Rockstar,97,90,8.6,7.2,0.4,18.0
+GTA V,XOne,Action,2014,Rockstar,97,89,7.9,6.8,0.3,16.5
+GTA V,PC,Action,2015,Rockstar,96,89,3.0,6.5,0.1,10.7
